@@ -1,0 +1,23 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "services": [
+    {
+      "name": "backend",
+      "source": {
+        "repoPath": "backend"
+      },
+      "build": {
+        "builder": "NIXPACKS"
+      }
+    },
+    {
+      "name": "frontend",
+      "source": {
+        "repoPath": "frontend"
+      },
+      "build": {
+        "builder": "NIXPACKS"
+      }
+    }
+  ]
+}
